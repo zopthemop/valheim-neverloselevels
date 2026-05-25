@@ -13,6 +13,7 @@ public class Plugin : BaseUnityPlugin
 	public const string ModGUID = "zopthemop.neverloselevels";
 	public const string ModName = "Never Lose Levels";
 	public const string ModVersion = "1.0.0";
+	public const string ModDescription = "Never lose levels when dying, only progress towards next level";
 
     private void Awake()
     {

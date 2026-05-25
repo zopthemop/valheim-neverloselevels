@@ -1,0 +1,7 @@
+{
+  "name": "NeverLoseLevels",
+  "description": "Never lose levels when dying, only progress towards next level",
+  "version_number": "1.0.0",
+  "dependencies": [],
+  "website_url": "https://github.com/zopthemop/valheim-neverloselevels"
+}
